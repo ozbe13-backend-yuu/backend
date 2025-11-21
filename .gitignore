@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+# IDE
+.idea/
+# Poetry
+poetry.lock
+uv.lock
+#mac_os
+*.DS_Store
+#docker
+docker-compose.override.yml
+# 환경 변수
+.env

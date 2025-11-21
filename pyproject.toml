@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "ai-fintech"
+version = "0.1.0"
+description = "AI기반 핀테크 플랫폼"
+authors = ["gmansu177@gmail.com"]
+license = "MIT"
+readme = "README.md"
+packages = [
+    { include = "app" }
+]
+
+[tool.poetry.dependencies]
+python = ">=3.11"
+fastapi = ">=0.121.2,<0.122.0"
+uvicorn = "0.38.0"
+
+
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=9.0.1,<10.0.0"
+black = ">=25.11.0,<26.0.0"
+isort = ">=7.0.0,<8.0.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
